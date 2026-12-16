@@ -30,6 +30,30 @@ waitfor \
 
 ## Quick Start
 
+### One-line install (macOS & Linux, no `sudo`)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/vectrasys/waitfor/main/install.sh | sh
+```
+
+Prefer inspecting scripts before running?
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/vectrasys/waitfor/main/install.sh -o install.sh
+less install.sh
+sh install.sh
+```
+
+The installer downloads a prebuilt native binary with `SHA-256` verification when a release exists, or falls back cleanly to a zero-dependency source install (Node.js 22+ or Bun) in `~/.local/share/waitfor` linked to `~/.local/bin/waitfor`.
+
+Uninstall anytime:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/vectrasys/waitfor/main/install.sh | sh -s -- --uninstall
+```
+
+### From source / standalone binary
+
 ```bash
 git clone https://github.com/vectrasys/waitfor.git
 cd waitfor
@@ -37,7 +61,7 @@ npm link
 waitfor --help
 ```
 
-Or compile a standalone binary with Bun:
+Or compile a standalone binary locally with Bun:
 
 ```bash
 bun run build:bin
