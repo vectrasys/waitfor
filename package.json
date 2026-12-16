@@ -1,0 +1,39 @@
+{
+  "name": "@vectrasys/waitfor",
+  "version": "0.1.0",
+  "description": "Deterministic CLI & TUI event waiter with ok/fail composition, JSON output, and an on-the-fly JavaScript profile DSL.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "waitfor": "./bin/waitfor.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build:bin": "bun build ./bin/waitfor.js --compile --outfile ./dist/waitfor"
+  },
+  "keywords": [
+    "cli",
+    "tui",
+    "waitfor",
+    "wait",
+    "devops",
+    "automation",
+    "agents",
+    "dsl",
+    "deterministic"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vectrasys/waitfor.git"
+  }
+}
